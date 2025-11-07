@@ -3,23 +3,23 @@ const mongoose = require('mongoose');
 const ProductSchema = mongoose.Schema(
     {
         name: {
-            type:String,
+            type: String,
             required: [true, "Please enter product name"],
         },
 
-        quantity:{
-            type:Number,
-            required: true,
-            default: 0,
-        },
-
-        price:{
+        quantity: {
             type: Number,
             required: true,
             default: 0,
         },
 
-        image:{
+        price: {
+            type: Number,
+            required: true,
+            default: 0,
+        },
+
+        image: {
             type: String,
             required: false,
         },
@@ -30,5 +30,5 @@ const ProductSchema = mongoose.Schema(
 );
 
 
-const Product = mongoose.model('Product', ProductSchema );
+const Product = mongoose.model('Product', ProductSchema);
 module.exports = Product;
